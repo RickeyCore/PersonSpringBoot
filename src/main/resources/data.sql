@@ -1,0 +1,7 @@
+insert into person (age, email, name) values(18, 'John@gmail.com', 'John')
+insert into person (age, email, name) values(19, 'Bebra@gmail.com', 'Bebra')
+insert into person (age, email, name) values(20, 'Ellie@gmail.com', 'Ellie')
+insert into person (age, email, name) values(21, 'Emma@gmail.com', 'Emma')
+insert into person (age, email, name) values(22, 'Sophie@gmail.com', 'Sophie')
+insert into person (age, email, name) values(23, 'Kelly@gmail.com', 'Kelly')
+insert into person (age, email, name) values(24, 'Nathan@gmail.com', 'Nathan')
